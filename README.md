@@ -24,8 +24,8 @@
 ### Giai đoạn 1: Khởi động & Tổng quan tài liệu (Tuần 1–3)
 | Trạng thái | Tuần | Công việc | Phụ trách | Đầu ra (Deliverable) |
 | :---: | :---: | :--- | :---: | :--- |
-| [ ] | 1 | Tạo repo GitHub, mời thành viên, tạo cấu trúc thư mục (`data/`, `literature/`, `notebooks/`, `app/`, `report/`) | TV1 | Repo hoạt động + bảng phân công |
-| [ ] | 1 | Tải dữ liệu *Garment Worker Productivity* (UCI/Kaggle) và lập bảng giải thích ý nghĩa 15 biến | TV1 | `data/garments_worker_productivity.csv` + mô tả biến |
+| [x] | 1 | Tạo repo GitHub, mời thành viên, tạo cấu trúc thư mục (`data/`, `literature/`, `notebooks/`, `app/`, `report/`) | TV1 | Repo hoạt động + bảng phân công |
+| [x] | 1 | Tải dữ liệu *Garment Worker Productivity* (UCI/Kaggle) và lập bảng giải thích ý nghĩa 15 biến | TV1 | `data/garments_worker_productivity.csv` + mô tả biến |
 | [ ] | 1–2 | Đọc 2 bài nền tảng (Imran et al., 2019; Sabuj et al., 2023) + mỗi bạn tìm đọc thêm 3 bài trên Google Scholar | TV1, TV2 | `literature/review_table.md` (tổng 6–8 bài) |
 | [ ] | 2–3 | Chốt khoảng trống nghiên cứu (Research Gap) & viết đề cương ngắn 2–3 trang | TV1, TV2 | File đề cương trong `report/` |
 | [ ] | 3 | Gửi đề cương xin ý kiến GVHD & hỏi lịch đăng ký NCKH Khoa Cơ khí | TV1 | Ghi chú góp ý từ GVHD |
