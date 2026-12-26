@@ -2,14 +2,20 @@
 
 **Đề tài:** Ứng dụng học máy có khả năng giải thích (Explainable AI) trong dự đoán hiệu suất chuyền may và hỗ trợ điều chỉnh nguồn lực sản xuất  
 **Đơn vị:** Bộ môn Kỹ thuật Dệt May – Khoa Cơ khí, ĐH Bách khoa TP.HCM  
-**Thời gian dự kiến:** 12 tuần
+**Quy mô nhóm:** 2 thành viên | **Thời gian dự kiến:** 12 tuần *(có thể giãn lên 14–16 tuần nếu trùng mùa thi)*
 
-## Thành viên & Vai trò
-- **TV1 (`@ten-tv1`) — Trưởng nhóm / Kỹ thuật Dệt May:** Quản lý tiến độ, liên hệ GVHD, chuẩn hóa kiến thức ngành may (SMV, WIP, `idle_time`), tổng hợp báo cáo.
-- **TV2 (`@ten-tv2`) — Phân tích nghiệp vụ / QLCN:** Tổng hợp tài liệu (Literature Review), phân tích thống kê EDA, giải thích kết quả SHAP theo góc nhìn IE/Lean, thiết kế kịch bản "what-if".
-- **TV3 (`@ten-tv3`) — Mô hình ML & Demo:** Tiền xử lý dữ liệu, huấn luyện & so sánh mô hình, chạy SHAP, đóng gói web demo Streamlit. *(TV1 & TV2 hỗ trợ kiểm thử và ghi chú code.)*
+## Thành viên & Phân vai
+- **TV1 (`@ten-tv1`) — Nghiệp vụ Dệt May, Dữ liệu & Báo cáo:**
+  - Đầu mối liên hệ GVHD, quản lý tiến độ trên GitHub.
+  - Chuẩn hóa kiến thức ngành may (SMV, WIP, `idle_time`, `no_of_style_change`).
+  - Làm sạch dữ liệu, phân tích khám phá (EDA), diễn giải kết quả SHAP và kiểm thử giao diện demo.
+- **TV2 (`@ten-tv2`) — Mô hình Học máy & Demo:**
+  - Thiết lập pipeline chia tập dữ liệu theo thời gian.
+  - Huấn luyện, so sánh các mô hình (Ridge, Random Forest, XGBoost, LightGBM).
+  - Chạy phân tích SHAP và đóng gói web demo Streamlit (*what-if*).
+- **Cả hai cùng làm:** Đọc tài liệu đi trước, phân tích sai số (*error analysis*), viết báo cáo, làm slide và tập phản biện.
 
-> **Lưu ý làm việc nhóm:** Ghi rõ tên khi tạo notebook (ví dụ: `01_eda_lan.ipynb`) để tránh ghi đè file của nhau. Không đăng dữ liệu nhạy cảm nếu sau này có xin thêm số liệu từ xưởng may.
+> **Mẹo cho nhóm 2 người:** Hẹn họp nhanh **30 phút/tuần** (trực tiếp hoặc Google Meet) để kiểm tra bảng công việc và giải thích cho nhau hiểu phần mình làm — tránh tình trạng người kia không hiểu code/báo cáo khi ra hội đồng.
 
 ---
 
@@ -18,44 +24,40 @@
 ### Giai đoạn 1: Khởi động & Tổng quan tài liệu (Tuần 1–3)
 | Trạng thái | Tuần | Công việc | Phụ trách | Đầu ra (Deliverable) |
 | :---: | :---: | :--- | :---: | :--- |
-| [ ] | 1 | Tạo repo GitHub, mời thành viên, thống nhất quy ước thư mục | TV1 | Repo hoạt động + bảng phân công |
-| [ ] | 1 | Tải bộ dữ liệu *Garment Worker Productivity* (UCI/Kaggle) và mô tả ý nghĩa 15 cột | TV1, TV2 | File `data/garments_worker_productivity.csv` + file mô tả biến |
-| [ ] | 1–2 | Tìm & đọc 2 bài nền tảng (Imran et al., 2019; Sabuj et al., 2023) + 5–8 bài mới trên Google Scholar | TV1, TV2, TV3 | Bảng tổng hợp tài liệu (`literature/review_table.xlsx` hoặc `.md`) |
-| [ ] | 2–3 | Xác định khoảng trống nghiên cứu (Research Gap) & chốt khung đề tài | Cả nhóm | Đề cương thuyết minh ngắn 2–3 trang |
-| [ ] | 3 | Gửi đề cương/kết quả bước đầu xin ý kiến GVHD & hỏi quy trình đăng ký NCKH Khoa Cơ khí | TV1 | Biên bản góp ý từ GVHD |
+| [ ] | 1 | Tạo repo GitHub, mời thành viên, tạo cấu trúc thư mục (`data/`, `literature/`, `notebooks/`, `app/`, `report/`) | TV1 | Repo hoạt động + bảng phân công |
+| [ ] | 1 | Tải dữ liệu *Garment Worker Productivity* (UCI/Kaggle) và lập bảng giải thích ý nghĩa 15 biến | TV1 | `data/garments_worker_productivity.csv` + mô tả biến |
+| [ ] | 1–2 | Đọc 2 bài nền tảng (Imran et al., 2019; Sabuj et al., 2023) + mỗi bạn tìm đọc thêm 3 bài trên Google Scholar | TV1, TV2 | `literature/review_table.md` (tổng 6–8 bài) |
+| [ ] | 2–3 | Chốt khoảng trống nghiên cứu (Research Gap) & viết đề cương ngắn 2–3 trang | TV1, TV2 | File đề cương trong `report/` |
+| [ ] | 3 | Gửi đề cương xin ý kiến GVHD & hỏi lịch đăng ký NCKH Khoa Cơ khí | TV1 | Ghi chú góp ý từ GVHD |
 
-### Giai đoạn 2: Khám phá dữ liệu & Xây dựng mô hình (Tuần 4–7)
+### Giai đoạn 2: Làm sạch dữ liệu & Mô hình ML (Tuần 4–7)
 | Trạng thái | Tuần | Công việc | Phụ trách | Đầu ra (Deliverable) |
 | :---: | :---: | :--- | :---: | :--- |
-| [ ] | 4 | Làm sạch dữ liệu: kiểm tra thiếu (`wip`), lỗi gõ nhãn (`department`), ngoại lai | TV2, TV3 | `notebooks/01_data_cleaning.ipynb` |
-| [ ] | 4–5 | Phân tích khám phá (EDA) tách riêng *sewing* và *finishing*; vẽ biểu đồ xu hướng theo thời gian/chuyền | TV2 | `notebooks/02_eda.ipynb` + nhận xét nghiệp vụ |
-| [ ] | 5–6 | Thiết lập pipeline chia tập train/test **theo thời gian** (tránh rò rỉ dữ liệu) & chạy mô hình mốc (Linear/Ridge Regression) | TV3 | `notebooks/03_baseline_model.ipynb` |
-| [ ] | 6–7 | Huấn luyện, tối ưu siêu tham số và so sánh Random Forest, XGBoost, LightGBM (MAE, RMSE, R²) | TV3 | `notebooks/04_model_comparison.ipynb` + bảng kết quả |
-| [ ] | 7 | Phân tích các trường hợp mô hình dự đoán sai nhiều nhất (*error analysis*) dưới góc nhìn xưởng may | TV1, TV2 | Mục ghi chú nguyên nhân sai số |
+| [ ] | 4 | Làm sạch dữ liệu: kiểm tra thiếu (`wip`), sửa nhãn lỗi (`department`), kiểm tra ngoại lai | TV1 | `notebooks/01_data_cleaning.ipynb` |
+| [ ] | 4–5 | Phân tích khám phá (EDA) tách riêng *sewing* và *finishing*; vẽ biểu đồ năng suất theo thời gian/chuyền | TV1 | `notebooks/02_eda.ipynb` + nhận xét |
+| [ ] | 5–6 | Chia train/test **theo thứ tự thời gian** (tránh rò rỉ dữ liệu) & chạy mô hình mốc (Linear/Ridge Regression) | TV2 | `notebooks/03_baseline_model.ipynb` |
+| [ ] | 6–7 | Huấn luyện, tinh chỉnh và so sánh Random Forest, XGBoost, LightGBM (MAE, RMSE, R²) | TV2 | `notebooks/04_model_comparison.ipynb` + bảng chỉ số |
+| [ ] | 7 | Soát lại kết quả chéo & phân tích các ca mô hình dự đoán sai nhiều nhất (*error analysis*) | TV1, TV2 | Ghi chú nguyên nhân sai số |
 
-### Giai đoạn 3: Giải thích SHAP & Đóng gói Demo (Tuần 8–9)
+### Giai đoạn 3: Giải thích SHAP & Demo (Tuần 8–9)
 | Trạng thái | Tuần | Công việc | Phụ trách | Đầu ra (Deliverable) |
 | :---: | :---: | :--- | :---: | :--- |
-| [ ] | 8 | Chạy phân tích SHAP (biểu đồ tổng quan + biểu đồ từng chuyền/ngày cụ thể) | TV3 | Biểu đồ SHAP lưu trong `report/figures/` |
-| [ ] | 8 | Diễn giải yếu tố ảnh hưởng mạnh nhất & liên hệ giải pháp cân bằng chuyền / IE / giảm WIP | TV1, TV2 | Bản thảo mục "Thảo luận" |
-| [ ] | 9 | Xây dựng web demo đơn giản bằng Streamlit (nhập thông số + xem dự đoán + thử kịch bản "what-if") | TV3 | Thư mục `app/` chạy được |
-| [ ] | 9 | Dùng thử demo, kiểm tra lỗi nhập liệu và tính dễ hiểu cho người không chuyên AI | TV1, TV2 | Danh sách góp ý chỉnh sửa UI |
+| [ ] | 8 | Chạy phân tích SHAP (biểu đồ tổng quan + 2–3 ví dụ chuyền/ngày cụ thể) | TV2 | Biểu đồ lưu trong `report/figures/` |
+| [ ] | 8 | Diễn giải yếu tố ảnh hưởng mạnh nhất & đề xuất giải pháp IE/cân bằng chuyền/giảm WIP | TV1 | Bản nháp mục "Thảo luận" |
+| [ ] | 9 | Làm web demo đơn giản bằng Streamlit (dự đoán + thử kịch bản "what-if") | TV2 | Thư mục `app/` chạy được |
+| [ ] | 9 | Dùng thử web demo, bắt lỗi nhập liệu và chụp ảnh màn hình minh họa cho báo cáo | TV1 | Ảnh chụp demo + danh sách sửa lỗi (nếu có) |
 
-### Giai đoạn 4: Viết báo cáo & Nghiệm thu (Tuần 10–12)
+### Giai đoạn 4: Báo cáo & Nghiệm thu (Tuần 10–12)
 | Trạng thái | Tuần | Công việc | Phụ trách | Đầu ra (Deliverable) |
 | :---: | :---: | :--- | :---: | :--- |
-| [ ] | 10 | Viết phần Đặt vấn đề, Tổng quan tài liệu & Phương pháp nghiên cứu (+ vẽ sơ đồ pipeline) | TV1, TV2 | Bản nháp `report/` (phần 1–3) |
-| [ ] | 10 | Viết phần Kết quả thực nghiệm, Bảng so sánh, Kết luận & Hạn chế | TV3, TV1 | Bản nháp `report/` (phần 4–5) |
-| [ ] | 11 | Chuẩn hóa trích dẫn bằng Zotero/Mendeley (IEEE hoặc APA), rà soát chính tả & hình vẽ | TV2, TV1 | Bản hoàn chỉnh gửi GVHD duyệt |
-| [ ] | 11–12 | Chỉnh sửa theo góp ý GVHD, làm slide/poster, tập thuyết trình & phản biện | Cả nhóm | Slide bảo vệ + Repo hoàn chỉnh |
+| [ ] | 10 | Viết phần Đặt vấn đề, Tổng quan tài liệu & Phương pháp (+ vẽ sơ đồ pipeline) | TV1 | Bản nháp `report/` (phần 1–3) |
+| [ ] | 10 | Viết phần Kết quả thực nghiệm, Bảng so sánh, Giải thích kỹ thuật mô hình & Hạn chế | TV2 | Bản nháp `report/` (phần 4–5) |
+| [ ] | 11 | Đọc chéo sửa lỗi cho nhau, chuẩn hóa trích dẫn bằng Zotero/Mendeley (IEEE hoặc APA) | TV1, TV2 | Bản hoàn chỉnh gửi GVHD duyệt |
+| [ ] | 11–12 | Chỉnh sửa theo góp ý GVHD, làm slide thuyết trình, tập dượt hỏi–đáp phản biện | TV1, TV2 | Slide bảo vệ + Repo hoàn chỉnh |
 
 ---
 
-## Quy ước đánh dấu trạng thái
+## Quy ước đánh dấu
 - `[ ]` Chưa làm / Đang làm
 - `[x]` Đã hoàn thành
-
-## Tài nguyên nhanh
-- **Dữ liệu:** UCI Machine Learning Repository — *Productivity Prediction of Garment Employees*
-- **Chạy code online:** Google Colab
-- **Quản lý tài liệu tham khảo:** Zotero / Mendeley
+- Đặt tên file có hậu tố rõ ràng nếu cùng sửa (ví dụ: `02_eda_v1.ipynb`) để không ghi đè mất bài nhau.
