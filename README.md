@@ -5,11 +5,11 @@
 **Quy mô nhóm:** 2 thành viên | **Thời gian dự kiến:** 12 tuần *(có thể giãn lên 14–16 tuần nếu trùng mùa thi)*
 
 ## Thành viên & Phân vai
-- **TV1 (`@ten-tv1`) — Nghiệp vụ Dệt May, Dữ liệu & Báo cáo:**
+- **Nguyễn Hoàng Quang Luật (TV1) — Nghiệp vụ Dệt May, Dữ liệu & Báo cáo:**
   - Đầu mối liên hệ GVHD, quản lý tiến độ trên GitHub.
   - Chuẩn hóa kiến thức ngành may (SMV, WIP, `idle_time`, `no_of_style_change`).
   - Làm sạch dữ liệu, phân tích khám phá (EDA), diễn giải kết quả SHAP và kiểm thử giao diện demo.
-- **TV2 (`@ten-tv2`) — Mô hình Học máy & Demo:**
+- **Nguyễn Cửu Nguyên Khoa (TV2) — Mô hình Học máy & Demo:**
   - Thiết lập pipeline chia tập dữ liệu theo thời gian.
   - Huấn luyện, so sánh các mô hình (Ridge, Random Forest, XGBoost, LightGBM).
   - Chạy phân tích SHAP và đóng gói web demo Streamlit (*what-if*).
