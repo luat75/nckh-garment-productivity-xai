@@ -1,63 +1,50 @@
-# NCKH: Dự đoán hiệu suất chuyền may bằng Học máy có thể giải thích (Explainable AI)
+# NCKH: Dự đoán Hiệu suất Chuyền may bằng Học máy có khả năng giải thích (Explainable AI)
 
-**Đề tài:** Ứng dụng học máy có khả năng giải thích (Explainable AI) trong dự đoán hiệu suất chuyền may và hỗ trợ điều chỉnh nguồn lực sản xuất  
-**Đơn vị:** Bộ môn Kỹ thuật Dệt May – Khoa Cơ khí, ĐH Bách khoa TP.HCM  
-**Quy mô nhóm:** 2 thành viên | **Thời gian dự kiến:** 12 tuần *(có thể giãn lên 14–16 tuần nếu trùng mùa thi)*
+**Tên đề tài:** Ứng dụng học máy có khả năng giải thích (Explainable AI) trong dự đoán hiệu suất chuyền may và hỗ trợ điều chỉnh nguồn lực sản xuất  
+**Đơn vị:** Bộ môn Kỹ thuật Dệt May – Khoa Cơ khí, Trường ĐH Bách khoa – ĐHQG TP.HCM  
+**Tiến độ hiện tại:** Đã hoàn thành 10 / 17 hạng mục (Khung dữ liệu, Tổng quan 5 bài báo, Notebooks `01`–`05`, Đề cương PDF & Web Demo *What-if*)
 
 ## Thành viên & Phân vai
-- **Nguyễn Hoàng Quang Luật (TV1) — Nghiệp vụ Dệt May, Dữ liệu & Báo cáo:**
-  - Đầu mối liên hệ GVHD, quản lý tiến độ trên GitHub.
-  - Chuẩn hóa kiến thức ngành may (SMV, WIP, `idle_time`, `no_of_style_change`).
-  - Làm sạch dữ liệu, phân tích khám phá (EDA), diễn giải kết quả SHAP và kiểm thử giao diện demo.
-- **Nguyễn Cửu Nguyên Khoa (TV2) — Mô hình Học máy & Demo:**
-  - Thiết lập pipeline chia tập dữ liệu theo thời gian.
-  - Huấn luyện, so sánh các mô hình (Ridge, Random Forest, XGBoost, LightGBM).
-  - Chạy phân tích SHAP và đóng gói web demo Streamlit (*what-if*).
-- **Cả hai cùng làm:** Đọc tài liệu đi trước, phân tích sai số (*error analysis*), viết báo cáo, làm slide và tập phản biện.
-
-> **Mẹo cho nhóm 2 người:** Hẹn họp nhanh **30 phút/tuần** (trực tiếp hoặc Google Meet) để kiểm tra bảng công việc và giải thích cho nhau hiểu phần mình làm — tránh tình trạng người kia không hiểu code/báo cáo khi ra hội đồng.
+- **TV1 — Nguyễn Hoàng Quang Luật (`@luat75`, Lớp CK25CDM1 – Ngành Công nghệ May):**
+  - Trưởng nhóm, đầu mối liên hệ GVHD, quản lý kho mã nguồn GitHub.
+  - Chuẩn hóa nghiệp vụ kỹ thuật may (SMV, WIP, chuyển đổi mã hàng), xây dựng pipeline Học máy (`01`–`05`) và ứng dụng Web Demo *What-if*.
+- **TV2 — Nguyễn Cửu Nguyên Khoa (Ngành Quản lý Công nghiệp – QLCN):**
+  - Phân tích nhận xét nghiệp vụ quản trị sản xuất / IE / Lean từ biểu đồ EDA, phân tích sai số (*error analysis*) và biểu đồ SHAP.
+  - Kiểm thử các kịch bản trên Web Demo, quản lý trích dẫn tài liệu (Zotero/IEEE), chủ trì biên soạn bản thảo Báo cáo tổng kết & Slide bảo vệ.
 
 ---
 
-## Bảng phân công công việc (12 tuần)
+## Bảng theo dõi tiến độ & Phân công công việc (12 tuần)
 
 ### Giai đoạn 1: Khởi động & Tổng quan tài liệu (Tuần 1–3)
-| Trạng thái | Tuần | Công việc | Phụ trách | Đầu ra (Deliverable) |
+| Trạng thái | Tuần | Công việc | Phụ trách | Đầu ra trên Repo |
 | :---: | :---: | :--- | :---: | :--- |
-| [x] | 1 | Tạo repo GitHub, mời thành viên, tạo cấu trúc thư mục (`data/`, `literature/`, `notebooks/`, `app/`, `report/`) | TV1 | Repo hoạt động + bảng phân công |
-| [x] | 1 | Tải dữ liệu *Garment Worker Productivity* (UCI/Kaggle) và lập bảng giải thích ý nghĩa 15 biến | TV1 | `data/garments_worker_productivity.csv` + mô tả biến |
-| [x] | 1–2 | Đọc 2 bài nền tảng (Imran et al., 2019; Sabuj et al., 2023) + mỗi bạn tìm đọc thêm 3 bài trên Google Scholar | TV1, TV2 | `literature/review_table.md` (tổng 6–8 bài) |
-| [x] | 2–3 | Chốt khoảng trống nghiên cứu (Research Gap) & viết đề cương ngắn 2–3 trang | TV1, TV2 | File đề cương trong `report/` |
-| [x] | 3 | Gửi đề cương xin ý kiến GVHD & hỏi lịch đăng ký NCKH Khoa Cơ khí | TV1 | Ghi chú góp ý từ GVHD |
+| [x] | 1 | Dựng kho GitHub, thiết lập cấu trúc 5 thư mục chuẩn | Quang Luật | `data/`, `literature/`, `notebooks/`, `app/`, `report/` |
+| [x] | 1 | Chuẩn hóa dữ liệu UCI & lập từ điển 15 biến theo thời điểm vận hành chuyền | Quang Luật | `data/garments_worker_productivity.csv`, `data/feature_dictionary.md` |
+| [x] | 1–2 | Tổng hợp & phân tích phản biện 5 công trình quốc tế (2019–2025) | Quang Luật | `literature/review_table.md` |
+| [x] | 2 | Xác định 4 khoảng trống nghiên cứu & xuất Đề cương khảo sát 5 trang | Quang Luật | `report/De_Cuong_NCKH_Du_Doan_Hieu_Suat_Chuyen_May_XAI.pdf` |
+| [ ] | 3 | Gửi đề cương xin ý kiến định hướng GVHD & điều chỉnh theo góp ý | Cả nhóm | Biên bản góp ý từ GVHD |
 
-### Giai đoạn 2: Làm sạch dữ liệu & Mô hình ML (Tuần 4–7)
-| Trạng thái | Tuần | Công việc | Phụ trách | Đầu ra (Deliverable) |
+### Giai đoạn 2: Khám phá dữ liệu & Hệ mô hình Học máy (Tuần 4–7)
+| Trạng thái | Tuần | Công việc | Phụ trách | Đầu ra trên Repo |
 | :---: | :---: | :--- | :---: | :--- |
-| [ ] | 4 | Làm sạch dữ liệu: kiểm tra thiếu (`wip`), sửa nhãn lỗi (`department`), kiểm tra ngoại lai | TV1 | `notebooks/01_data_cleaning.ipynb` |
-| [ ] | 4–5 | Phân tích khám phá (EDA) tách riêng *sewing* và *finishing*; vẽ biểu đồ năng suất theo thời gian/chuyền | TV1 | `notebooks/02_eda.ipynb` + nhận xét |
-| [ ] | 5–6 | Chia train/test **theo thứ tự thời gian** (tránh rò rỉ dữ liệu) & chạy mô hình mốc (Linear/Ridge Regression) | TV2 | `notebooks/03_baseline_model.ipynb` |
-| [ ] | 6–7 | Huấn luyện, tinh chỉnh và so sánh Random Forest, XGBoost, LightGBM (MAE, RMSE, R²) | TV2 | `notebooks/04_model_comparison.ipynb` + bảng chỉ số |
-| [ ] | 7 | Soát lại kết quả chéo & phân tích các ca mô hình dự đoán sai nhiều nhất (*error analysis*) | TV1, TV2 | Ghi chú nguyên nhân sai số |
+| [x] | 4 | Làm sạch dữ liệu (`wip` khuyết ở `finishing`, lỗi nhãn `sweing`) | Quang Luật | `notebooks/01_data_cleaning.ipynb` |
+| [x] | 4–5 | Phân tích khám phá dữ liệu (EDA) tách riêng `sewing` và `finishing` | Quang Luật | `notebooks/02_eda.ipynb` |
+| [x] | 5–6 | Chia tập theo mốc ngày (`2015-02-26`), tách 2 kịch bản Đầu ca / Cuối ca & chạy mô hình mốc (`Ridge`) | Quang Luật | `notebooks/03_baseline_model.ipynb` |
+| [x] | 6–7 | Tinh chỉnh `TimeSeriesSplit` & so sánh RF, GBR, XGBoost, LightGBM, Stacking | Quang Luật | `notebooks/04_model_comparison.ipynb` |
+| [ ] | 7 | Viết báo cáo phân tích sâu nguyên nhân IE/QLCN cho Top 5 ca sai số lớn nhất (*error analysis*) | **Nguyên Khoa** | File phân tích trong `report/` |
 
-### Giai đoạn 3: Giải thích SHAP & Demo (Tuần 8–9)
-| Trạng thái | Tuần | Công việc | Phụ trách | Đầu ra (Deliverable) |
+### Giai đoạn 3: Giải thích SHAP & Ứng dụng Web Demo (Tuần 8–9)
+| Trạng thái | Tuần | Công việc | Phụ trách | Đầu ra trên Repo |
 | :---: | :---: | :--- | :---: | :--- |
-| [ ] | 8 | Chạy phân tích SHAP (biểu đồ tổng quan + 2–3 ví dụ chuyền/ngày cụ thể) | TV2 | Biểu đồ lưu trong `report/figures/` |
-| [ ] | 8 | Diễn giải yếu tố ảnh hưởng mạnh nhất & đề xuất giải pháp IE/cân bằng chuyền/giảm WIP | TV1 | Bản nháp mục "Thảo luận" |
-| [ ] | 9 | Làm web demo đơn giản bằng Streamlit (dự đoán + thử kịch bản "what-if") | TV2 | Thư mục `app/` chạy được |
-| [ ] | 9 | Dùng thử web demo, bắt lỗi nhập liệu và chụp ảnh màn hình minh họa cho báo cáo | TV1 | Ảnh chụp demo + danh sách sửa lỗi (nếu có) |
+| [x] | 8 | Phân tích SHAP toàn cục (Beeswarm/Bar) & Waterfall cục bộ từng ca hụt chuẩn | Quang Luật | `notebooks/05_shap_analysis.ipynb` |
+| [ ] | 8 | Viết mục "Thảo luận": liên hệ kết quả SHAP với giải pháp cân bằng chuyền / Lean / điều phối WIP | **Nguyên Khoa** | Bản thảo mục Thảo luận (`report/`) |
+| [x] | 9 | Xây dựng ứng dụng Web mô phỏng *What-if* (bản Offline HTML + bản Streamlit) | Quang Luật | `app/demo_chuyen_may_offline.html`, `app/streamlit_app.py` |
+| [ ] | 9 | Kiểm thử kịch bản trên Web Demo, chụp hình minh họa & triển khai link Streamlit Cloud | **Nguyên Khoa** | Báo cáo kiểm thử + ảnh chụp giao diện |
 
-### Giai đoạn 4: Báo cáo & Nghiệm thu (Tuần 10–12)
-| Trạng thái | Tuần | Công việc | Phụ trách | Đầu ra (Deliverable) |
+### Giai đoạn 4: Hoàn thiện Báo cáo & Bảo vệ (Tuần 10–12)
+| Trạng thái | Tuần | Công việc | Phụ trách | Đầu ra trên Repo |
 | :---: | :---: | :--- | :---: | :--- |
-| [ ] | 10 | Viết phần Đặt vấn đề, Tổng quan tài liệu & Phương pháp (+ vẽ sơ đồ pipeline) | TV1 | Bản nháp `report/` (phần 1–3) |
-| [ ] | 10 | Viết phần Kết quả thực nghiệm, Bảng so sánh, Giải thích kỹ thuật mô hình & Hạn chế | TV2 | Bản nháp `report/` (phần 4–5) |
-| [ ] | 11 | Đọc chéo sửa lỗi cho nhau, chuẩn hóa trích dẫn bằng Zotero/Mendeley (IEEE hoặc APA) | TV1, TV2 | Bản hoàn chỉnh gửi GVHD duyệt |
-| [ ] | 11–12 | Chỉnh sửa theo góp ý GVHD, làm slide thuyết trình, tập dượt hỏi–đáp phản biện | TV1, TV2 | Slide bảo vệ + Repo hoàn chỉnh |
-
----
-
-## Quy ước đánh dấu
-- `[ ]` Chưa làm / Đang làm
-- `[x]` Đã hoàn thành
-- Đặt tên file có hậu tố rõ ràng nếu cùng sửa (ví dụ: `02_eda_v1.ipynb`) để không ghi đè mất bài nhau.
+| [ ] | 10 | Viết Báo cáo tổng kết NCKH (Phần 1–3: Đặt vấn đề, Tổng quan, Phương pháp) | **Nguyên Khoa**, Quang Luật | Bản nháp `report/` (Phần 1–3) |
+| [ ] | 10–11 | Viết Báo cáo tổng kết NCKH (Phần 4–5: Kết quả thực nghiệm, Thảo luận, Kết luận & Hạn chế) | Quang Luật, **Nguyên Khoa** | Bản nháp `report/` (Phần 4–5) |
+| [ ] | 11–12 | Chuẩn hóa trích dẫn IEEE (Zotero), làm Slide bảo vệ & tập dượt hỏi–đáp phản biện | Cả nhóm | Báo cáo hoàn chỉnh + Slide bảo vệ |
