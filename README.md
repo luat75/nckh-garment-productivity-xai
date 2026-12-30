@@ -8,7 +8,7 @@
 - **TV1 — Nguyễn Hoàng Quang Luật (`@luat75`, Lớp CK25CDM1 – Ngành Công nghệ May):**
   - Trưởng nhóm, đầu mối liên hệ GVHD, quản lý kho mã nguồn GitHub.
   - Chuẩn hóa nghiệp vụ kỹ thuật may (SMV, WIP, chuyển đổi mã hàng), xây dựng pipeline Học máy (`01`–`05`) và ứng dụng Web Demo *What-if*.
-- **TV2 — Nguyễn Cửu Nguyên Khoa (Ngành Quản lý Công nghiệp – QLCN):**
+- **TV2 — Nguyễn Cửu Nguyên Khoa (`@khoavladimir`, Ngành Quản lý Công nghiệp – QLCN):**
   - Phân tích nhận xét nghiệp vụ quản trị sản xuất / IE / Lean từ biểu đồ EDA, phân tích sai số (*error analysis*) và biểu đồ SHAP.
   - Kiểm thử các kịch bản trên Web Demo, quản lý trích dẫn tài liệu (Zotero/IEEE), chủ trì biên soạn bản thảo Báo cáo tổng kết & Slide bảo vệ.
 
