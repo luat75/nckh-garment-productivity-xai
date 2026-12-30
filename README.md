@@ -2,7 +2,7 @@
 
 **Tên đề tài:** Ứng dụng học máy có khả năng giải thích (Explainable AI) trong dự đoán hiệu suất chuyền may và hỗ trợ điều chỉnh nguồn lực sản xuất  
 **Đơn vị:** Bộ môn Kỹ thuật Dệt May – Khoa Cơ khí, Trường ĐH Bách khoa – ĐHQG TP.HCM  
-**Tiến độ hiện tại:** Đã hoàn thành 10 / 17 hạng mục (Khung dữ liệu, Tổng quan 5 bài báo, Notebooks `01`–`05`, Đề cương PDF & Web Demo *What-if*)
+**Tiến độ hiện tại:** Đã hoàn thành 10 / 17 hạng mục (Khung dữ liệu, Tổng quan 5 bài báo, Notebooks `01`–`05`, Đề cương PDF & Web Demo *What-if* https://nckh-garment-appuctivity-xai-zpqy2cax4yfjebozsn8ha6.streamlit.app/)
 
 ## Thành viên & Phân vai
 - **TV1 — Nguyễn Hoàng Quang Luật (`@luat75`, Lớp CK25CDM1 – Ngành Công nghệ May):**
